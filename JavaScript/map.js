@@ -43,7 +43,7 @@ var PlaceIcon = L.Icon.extend({
     }
 });
 
-// Defining Icon variables for places we saved witgh different options
+// Defining Icon variables
 var currentIcon = new PlaceIcon({iconUrl: 'images/Current_Pin.png'}),
     savedIcon = new PlaceIcon({iconUrl: 'images/Saved_Pin.png'}),
     secretIcon = new PlaceIcon({
