@@ -42,10 +42,16 @@ We considered keyboard accessibility, responsive design, alternative text for im
 
 ## AI Use Declaration
 AI was used as a supporting and learning tool throughout the development of FASEKLO. It helped us organize our original idea, clarify concepts, and find practical approaches before starting the coding process.
+
 We used AI to get suggestions on CSS styling, responsive design, and possible improvements to the user interface.
+
 AI help making tecnical decisions regarding the APIs. We discussed whether using the Overpass API was worth it considering its long response times and occasional lack of response. It helped us understand how to use of the Nominatim API without making the project unnecessarily complicated. AI also suggested using the Browser Geolocation API to get the user's current location.
+
 During development, AI give us API information and coding tips whenever we got stuck.
-The original idea, implementation, testing, and final UI decisions were our responsibility. We reviewed and evaluated AI suggestions based on our project requirements. AI was mainly used to support our learning, clarify ideas, solve problems, and make better technical decisions. 
+
+The original idea, implementation, testing, and final UI decisions were our responsibility. We reviewed and evaluated AI suggestions based on our project requirements. AI was mainly used to support our learning, clarify 
+ideas, solve problems, and make better technical decisions. 
+
 AI was used to address all this `READMED.md` file, for better clarification and clear understanding of Faseklo.
 
 ## Division of Work
