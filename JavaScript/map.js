@@ -126,3 +126,25 @@ places.forEach(place => {
     });
 
 });
+
+function surprisePlace(){
+    let surprise = sessionStorage.getItem("surprisePlaceId");
+
+    if(surprise){
+        let chosenPlace = places.find(place => String(place.id) === surprise);
+
+        sessionStorage.removeItem("surprisePlaceId");
+
+        if(chosenPlace){
+            map.setView([chosenPlace.lat, chosenPlace.lng], 13);
+            showPlaceInfo(chosenPlace);
+
+            return true;
+        }
+    }
+
+    return false;
+}
+
+let surpriseActive = surprisePlace();
+getLocation(!surpriseActive);
