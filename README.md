@@ -41,16 +41,12 @@ Our original idea was to use the Overpass API to display points of interest with
 We considered keyboard accessibility, responsive design, alternative text for images, and visible focus indicators during development. CSS focus-visible styling was implemented to help users identify selected interactive elements, including buttons, navigation links, and map markers.
 
 ## AI Use Declaration
-
 AI was used as a supporting and learning tool throughout the development of FASEKLO. It helped us organize our original idea, clarify concepts, and find practical approaches before starting the coding process.
-
 We used AI to get suggestions on CSS styling, responsive design, and possible improvements to the user interface.
-
-AI also helped us make technical decisions regarding API usage. We discussed whether using the Overpass API was worth it considering its long response times and occasional lack of response. It helped us understand how we could take better advantage of the Nominatim API without making the project unnecessarily complicated. AI also suggested using the Browser Geolocation API to obtain the user's current location.
-
-During development, AI provided guidance with API information and coding tips whenever we got stuck.
-
-The original idea, implementation, testing, and final UI decisions were our responsibility. We reviewed and evaluated AI suggestions based on our project requirements. AI was mainly used to support our learning, clarify ideas, solve problems, and make better technical decisions.
+AI help making tecnical decisions regarding the APIs. We discussed whether using the Overpass API was worth it considering its long response times and occasional lack of response. It helped us understand how to use of the Nominatim API without making the project unnecessarily complicated. AI also suggested using the Browser Geolocation API to get the user's current location.
+During development, AI give us API information and coding tips whenever we got stuck.
+The original idea, implementation, testing, and final UI decisions were our responsibility. We reviewed and evaluated AI suggestions based on our project requirements. AI was mainly used to support our learning, clarify ideas, solve problems, and make better technical decisions. 
+AI was used to address all this `READMED.md` file, for better clarification and clear understanding of Faseklo.
 
 ## Division of Work
 
@@ -78,10 +74,13 @@ The original idea, implementation, testing, and final UI decisions were our resp
 ## Developers
 
 Gian Rosas & Anshika Sharma
+
 Okanagan College — Bachelor of Computer Information Systems
+
 COSC 219 — Client-Side Web Services
 
 ---
 
 **Discover. Save. Return.**
+
 © 2026 FASEKLO. All rights reserved.
