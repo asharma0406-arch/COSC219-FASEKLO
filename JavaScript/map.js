@@ -127,6 +127,18 @@ places.forEach(place => {
         }
     });
 
+    marker.on('click', function(){
+        showPlaceInfo(place);
+    });
+
+    marker.getElement().addEventListener('keydown', function(e){
+        if(e.key === "Enter" || e.key === " "){
+            e.preventDefault();
+            e.stopPropagation();
+            showPlaceInfo(place);
+        }
+    });
+
 });
 
 function surprisePlace(){
