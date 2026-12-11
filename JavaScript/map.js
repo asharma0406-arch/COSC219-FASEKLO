@@ -116,13 +116,27 @@ function showPlaceInfo(place){
 places.forEach(place => {
     let marker;
     if(place.type === "Default Place" || place.type === "Saved Place"){
-        marker = L.marker([place.lat, place.lng], {icon: savedIcon}).addTo(map);
+        marker = L.marker([place.lat, place.lng], {icon: savedIcon, keyboard: true, alt: place.name, title: place.name}).addTo(map);
     }else{
-        marker = L.marker([place.lat, place.lng], {icon: secretIcon}).addTo(map);
+        marker = L.marker([place.lat, place.lng], {icon: secretIcon, keyboard: true, alt: place.name, title: place.name}).addTo(map);
     }
+
+    marker.on('keypress', function(e){
+        if(e.originalEvent.key === "Enter"){
+            showPlaceInfo(place);
+        }
+    });
 
     marker.on('click', function(){
         showPlaceInfo(place);
+    });
+
+    marker.getElement().addEventListener('keydown', function(e){
+        if(e.key === "Enter" || e.key === " "){
+            e.preventDefault();
+            e.stopPropagation();
+            showPlaceInfo(place);
+        }
     });
 
 });
