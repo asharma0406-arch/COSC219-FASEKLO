@@ -1,6 +1,7 @@
 # FASEKLO — Version 1.0
 
 **Go Beyond the Map!**
+
 FASEKLO (Favourite Secret Location) is a website developed by explorers, for explorers. It allows users to discover new places, save their favourite locations, and return to them whenever they want.
 Our goal is to provide a simple and interactive platform where users can organize their favourite destinations and store them digitally.
 
